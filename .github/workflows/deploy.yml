@@ -28,7 +28,7 @@ jobs:
       FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
       BACKEND_URL: ${{ vars.BACKEND_URL || 'https://fieldpro-poc-backend.fly.dev' }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set up flyctl
         uses: superfly/flyctl-actions/setup-flyctl@master
